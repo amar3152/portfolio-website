@@ -90,7 +90,7 @@ window.SITE = {
         "Mobile responsive design",
         "Shareable URL"
       ],
-      price: 4999,
+      price: 1999,
       delivery: "2–4 days",
       theme: { from: "#ff6b9d", to: "#ffb86b" },
       cta: "Create Birthday Website"
@@ -116,7 +116,7 @@ window.SITE = {
         "Photo gallery",
         "Relationship counter"
       ],
-      price: 5999,
+      price: 1999,
       delivery: "3–5 days",
       theme: { from: "#ff7eb6", to: "#ff4081" },
       cta: "Create Proposal Website"
@@ -142,7 +142,7 @@ window.SITE = {
         "Floral animation",
         "Digital invitation sharing"
       ],
-      price: 9999,
+      price: 1999,
       delivery: "4–7 days",
       theme: { from: "#c471f5", to: "#fa71cd" },
       cta: "Create Wedding Invitation"
@@ -166,7 +166,7 @@ window.SITE = {
         "Stars & pastel theme",
         "Mobile responsive layout"
       ],
-      price: 5499,
+      price: 1999,
       delivery: "3–5 days",
       theme: { from: "#a3e3ff", to: "#ffb3d9" },
       cta: "Create Baby Shower Website"
@@ -190,7 +190,7 @@ window.SITE = {
         "Celebration animation",
         "Video section"
       ],
-      price: 5999,
+      price: 1999,
       delivery: "3–5 days",
       theme: { from: "#ff9a9e", to: "#fad0c4" },
       cta: "Create Anniversary Website"
@@ -214,7 +214,7 @@ window.SITE = {
         "Social sharing",
         "WhatsApp sharing"
       ],
-      price: 2999,
+      price: 1999,
       delivery: "1–3 days",
       theme: { from: "#f6d365", to: "#fda085" },
       cta: "Create Festival Greeting"
@@ -318,7 +318,7 @@ window.SITE = {
   pricingPlans: [
     {
       name: "Basic",
-      price: 4999,
+      price: 2499,
       tag: "",
       description: "A single, polished page to get you online quickly.",
       features: [
@@ -333,7 +333,7 @@ window.SITE = {
     },
     {
       name: "Standard",
-      price: 9999,
+      price: 7499,
       tag: "Most Popular",
       description: "A full multi-section website with personality.",
       features: [
