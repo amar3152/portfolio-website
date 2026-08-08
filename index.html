@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Professional responsive websites for businesses, events, creators and personal brands. Explore custom website design, invitation websites, landing pages, e-commerce solutions and more.">
+  <meta property="og:title" content="Amar Bhoite | Web Development & Digital Website Services">
+  <meta property="og:description" content="Professional responsive websites for businesses, events, creators and personal brands. Explore custom website design, invitation websites, landing pages, e-commerce solutions and more.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/images/og-image.png">
+  <meta name="theme-color" content="#6366f1">
+  <title>Amar Bhoite | Web Development & Digital Website Services</title>
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+<body data-page="home">
+
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <div class="loader-wrap" id="loader">
+    <div>
+      <div class="loader"><svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></div>
+      <div class="loader-text">Loading</div>
+    </div>
+  </div>
+
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <div class="announce" id="announce">
+    <span id="announce-text"></span>
+    <button class="announce-close" id="announce-close" aria-label="Dismiss announcement">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+    </button>
+  </div>
+
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand" aria-label="Amar Bhoite — home">
+        <span class="brand-mark" aria-hidden="true">A</span>
+        <span>
+          <span data-brand-name>Amar Bhoite</span>
+          <small data-brand-tagline>Web Development & Digital Website Services</small>
+        </span>
+      </a>
+      <nav class="nav-links" id="nav-links" aria-label="Main navigation"></nav>
+      <div class="nav-actions">
+        <button class="icon-btn" id="theme-toggle" aria-label="Toggle dark mode"></button>
+        <a class="btn btn-primary btn-sm" href="order.html">Order Now</a>
+        <button class="icon-btn nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobile-menu" aria-label="Mobile menu">
+    <div class="mm-head">
+      <span class="brand">
+        <span class="brand-mark" aria-hidden="true">A</span>
+        <span><span data-brand-name>Amar Bhoite</span><small data-brand-tagline>Web Development & Digital Website Services</small></span>
+      </span>
+      <button class="icon-btn" id="mobile-close" aria-label="Close menu">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+      </button>
+    </div>
+    <nav id="mobile-links" aria-label="Mobile navigation"></nav>
+    <a class="btn btn-primary" href="order.html">Start Your Project</a>
+  </div>
+  <div class="menu-overlay" id="menu-overlay" aria-hidden="true"></div>
+
+  <main id="main">
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-bg">
+        <span class="hero-blob blob-1"></span>
+        <span class="hero-blob blob-2"></span>
+        <span class="hero-blob blob-3"></span>
+        <span class="cursor-glow" aria-hidden="true"></span>
+        <div class="particles" data-particles="22" aria-hidden="true"></div>
+      </div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow hero-anim">Web Development &amp; Digital Website Services</span>
+          <h1 class="hero-anim">Your Idea.<br>Your Story.<br><span class="text-grad">Your Website.</span></h1>
+          <p class="hero-anim mt-3" style="font-size:1.15rem;max-width:520px">Create a beautiful, personalized website for your business, celebration, event or special moment.</p>
+          <div class="btn-row hero-anim">
+            <a class="btn btn-primary btn-lg" href="services.html">Explore Services</a>
+            <a class="btn btn-ghost btn-lg" href="order.html">Start Your Project</a>
+          </div>
+          <div class="hero-tagline hero-anim">
+            <span class="live-dot" aria-hidden="true"></span>
+            <span>Websites designed for people, brands &amp; special moments.</span>
+          </div>
+          <div class="hero-stats" id="hero-stats"></div>
+        </div>
+        <div class="mock-wrap hero-anim">
+          <div class="mock" aria-hidden="true">
+            <div class="mock-bar">
+              <span class="mock-dot r"></span><span class="mock-dot y"></span><span class="mock-dot g"></span>
+              <span class="mock-url">yourwebsite.com</span>
+            </div>
+            <div class="mock-body">
+              <div class="mock-hero">
+                <h4>✨ A Beautiful Website</h4>
+                <p>Custom · Responsive · Personal</p>
+              </div>
+              <div class="mock-cards">
+                <div class="mock-mini"><span class="bar grad"></span><span class="bar"></span><span class="bar sm"></span></div>
+                <div class="mock-mini"><span class="bar grad" style="background:linear-gradient(135deg,#ec4899,#f97316)"></span><span class="bar"></span><span class="bar sm"></span></div>
+                <div class="mock-mini"><span class="bar grad" style="background:linear-gradient(135deg,#10b981,#38bdf8)"></span><span class="bar"></span><span class="bar sm"></span></div>
+              </div>
+            </div>
+          </div>
+          <div class="float-card fc-1"><span class="live-dot"></span> Live &amp; Responsive</div>
+          <div class="float-card fc-2">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3Z"/></svg>
+            Custom Design
+          </div>
+          <div class="float-card fc-3">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+            Fast &amp; Modern
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRUST / BENEFITS -->
+    <section class="section section-tight">
+      <div class="container">
+        <div class="trust-grid">
+          <div class="card trust-item reveal">
+            <div class="trust-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="10" height="14" x="7" y="5" rx="2"/><path d="M12 17v.01"/></svg></div>
+            <h3>Responsive Design</h3>
+            <p>Perfect on phones, tablets and desktops — every time.</p>
+          </div>
+          <div class="card trust-item reveal reveal-delay-1">
+            <div class="trust-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></div>
+            <h3>Fast Performance</h3>
+            <p>Lightweight and optimized so pages load quickly.</p>
+          </div>
+          <div class="card trust-item reveal reveal-delay-2">
+            <div class="trust-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v3m0 12v3m9-9h-3M6 12H3m13.6-6.6-2.1 2.1m-7 7-2.1 2.1m11.2 0-2.1-2.1m-7-7L6.4 5.4"/></svg></div>
+            <h3>Modern UI</h3>
+            <p>Clean, elegant interfaces that keep visitors engaged.</p>
+          </div>
+          <div class="card trust-item reveal reveal-delay-3">
+            <div class="trust-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3Z"/></svg></div>
+            <h3>Custom Development</h3>
+            <p>Built around your idea, photos and brand — never a copy.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED SERVICES -->
+    <section class="section bg-soft" id="services">
+      <div class="container">
+        <div class="section-head center">
+          <span class="eyebrow">Services</span>
+          <h2>Ready-Made Websites,<br><span class="text-grad">Made Personal.</span></h2>
+          <p>From birthday surprises to business websites — pick a service, and I'll build it around your photos, story and style.</p>
+        </div>
+        <div class="services-grid" id="featured-services"></div>
+        <div class="center mt-5">
+          <a class="btn btn-primary btn-lg" href="services.html">View All Services</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHAT CAN I CREATE FOR YOU -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head center">
+          <span class="eyebrow">Categories</span>
+          <h2>What Can I Create For You?</h2>
+          <p>Nine ready-made website services across six categories — plus fully custom builds.</p>
+        </div>
+        <div class="trust-grid cat-grid">
+          <a class="card trust-item reveal" href="services.html" style="text-align:center">
+            <div class="trust-icon" style="margin-inline:auto">🎂</div><h3>Celebrations</h3><p>Birthdays, proposals, weddings</p>
+          </a>
+          <a class="card trust-item reveal reveal-delay-1" href="services.html" style="text-align:center">
+            <div class="trust-icon" style="margin-inline:auto">💐</div><h3>Events</h3><p>Festival &amp; event greetings</p>
+          </a>
+          <a class="card trust-item reveal reveal-delay-2" href="services.html" style="text-align:center">
+            <div class="trust-icon" style="margin-inline:auto">💼</div><h3>Business</h3><p>Shops, salons, restaurants</p>
+          </a>
+          <a class="card trust-item reveal reveal-delay-3" href="services.html" style="text-align:center">
+            <div class="trust-icon" style="margin-inline:auto">🛒</div><h3>E-commerce</h3><p>Online stores &amp; catalogs</p>
+          </a>
+          <a class="card trust-item reveal reveal-delay-4" href="services.html" style="text-align:center">
+            <div class="trust-icon" style="margin-inline:auto">✨</div><h3>Personal</h3><p>Portfolios &amp; personal brands</p>
+          </a>
+          <a class="card trust-item reveal reveal-delay-4" href="contact.html" style="text-align:center">
+            <div class="trust-icon" style="margin-inline:auto">🧩</div><h3>Custom</h3><p>Anything you imagine</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- DEMO SHOWCASE -->
+    <section class="section bg-soft" id="demos">
+      <div class="container">
+        <div class="section-head center">
+          <span class="eyebrow">Demo Showcase</span>
+          <h2>See It In Action</h2>
+          <p>A few recent demo projects across birthdays, weddings, festivals and business websites.</p>
+        </div>
+        <div class="portfolio-grid" id="portfolio-home"></div>
+        <div class="center mt-5">
+          <a class="btn btn-primary btn-lg" href="portfolio.html">Explore Full Portfolio</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head center">
+          <span class="eyebrow">How It Works</span>
+          <h2>From Idea to Live Website in 7 Steps</h2>
+          <p>A simple, transparent process — no confusion, just a great website.</p>
+        </div>
+        <div class="steps-grid" id="steps-grid"></div>
+        <div class="center mt-5">
+          <a class="btn btn-ghost btn-lg" href="order-process.html">View Full Process</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRICING -->
+    <section class="section bg-soft" id="pricing">
+      <div class="container">
+        <div class="section-head center">
+          <span class="eyebrow">Pricing</span>
+          <h2>Simple, Transparent Pricing</h2>
+          <p>Three packages that fit most projects. Prices shown are starting points — final quotes are tailored to your needs.</p>
+        </div>
+        <div class="pricing-grid" id="home-pricing"></div>
+        <p class="price-hint">Need a custom quote? <a href="contact.html" style="color:var(--primary);font-weight:600">Request a custom quote</a> — no obligation.</p>
+      </div>
+    </section>
+
+    <!-- WHY CHOOSE US -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head center">
+          <span class="eyebrow">Why Choose Me</span>
+          <h2>Built With Care,<br><span class="text-grad">Delivered With Support.</span></h2>
+        </div>
+        <div class="feature-grid" id="why-grid"></div>
+      </div>
+    </section>
+
+    <!-- TECHNOLOGY -->
+    <section class="section bg-soft">
+      <div class="container">
+        <div class="section-head center">
+          <span class="eyebrow">Technology</span>
+          <h2>The Stack Behind Every Website</h2>
+          <p>Modern frontend, backend, database and data tools — used thoughtfully per project.</p>
+        </div>
+        <div class="marquee mb-4" id="tech-marquee" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <!-- CUSTOM WEBSITE CTA -->
+    <section class="section">
+      <div class="container">
+        <div class="cta-banner reveal">
+          <div class="cta-bubbles" aria-hidden="true"></div>
+          <span class="eyebrow" style="background:rgba(255,255,255,.18);color:#fff">Custom Builds</span>
+          <h2>Have a Different Idea?</h2>
+          <p>Tell us what you need and we'll create a website tailored to your idea, brand and audience.</p>
+          <div class="btn-row">
+            <a class="btn btn-white btn-lg" href="contact.html">Request Custom Quote</a>
+            <a class="btn btn-outline-white btn-lg" href="services.html">View Services</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section bg-soft">
+      <div class="container">
+        <div class="section-head center">
+          <span class="eyebrow">FAQ</span>
+          <h2>Frequently Asked Questions</h2>
+          <p>Quick answers to the questions I hear most often.</p>
+        </div>
+        <div class="faq-list" id="faq-list-home"></div>
+        <div class="center mt-5">
+          <a class="btn btn-ghost btn-lg" href="faq.html">View All Questions</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT CTA -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="cta-banner reveal" style="background:linear-gradient(135deg,#0f172a,#3b2f8f)">
+          <h2>Let's Build Something You'll Love.</h2>
+          <p>Have an idea for a website? Tell us what you need and let's turn it into a beautiful digital experience.</p>
+          <div class="btn-row">
+            <a class="btn btn-white btn-lg" href="order.html">Start Your Project</a>
+            <a class="btn btn-outline-white btn-lg" data-wa href="#">Chat on WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand">
+            <span class="brand-mark" aria-hidden="true">A</span>
+            <span><span data-brand-name>Amar Bhoite</span><small data-brand-tagline>Web Development &amp; Digital Website Services</small></span>
+          </a>
+          <p>Professional, responsive and personalized websites — built for businesses, creators, couples, events and personal brands. Based in <span data-location></span>.</p>
+          <div class="footer-social">
+            <a class="icon-btn" data-linkedin href="#" aria-label="LinkedIn"></a>
+            <a class="icon-btn" data-github href="#" aria-label="GitHub"></a>
+            <a class="icon-btn" data-wa href="#" aria-label="WhatsApp"></a>
+            <a class="icon-btn" data-email href="#" aria-label="Email"></a>
+          </div>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul class="footer-links" id="footer-quick"></ul>
+        </div>
+        <div>
+          <h4>Services</h4>
+          <ul class="footer-links" id="footer-services"></ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <ul class="footer-links">
+            <li><a class="link-text" data-phone href="#">+91 83296 90258</a></li>
+            <li><a class="link-text" data-email href="#">bhoiteamar3152000@gmail.com</a></li>
+            <li><a class="link-text" data-wa href="#">+91 8329690258</a></li>
+            <li><a class="link-text" data-linkedin href="#">LinkedIn</a></li>
+            <li><a class="link-text" data-github href="#">GitHub</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span id="year">2026</span> <span data-brand-name>Amar Bhoite</span>. All Rights Reserved.</p>
+        <div class="footer-links" style="display:flex;gap:18px;flex-direction:row">
+          <a href="privacy-policy.html">Privacy Policy</a>
+          <a href="terms.html">Terms &amp; Conditions</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <a class="fab-wa" id="fab-wa" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+  </a>
+
+  <button class="back-top" id="back-top" aria-label="Back to top">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5"/><path d="m5 12 7-7 7 7"/></svg>
+  </button>
+
+  <div class="toast-wrap" id="toast-wrap" aria-live="polite"></div>
+
+  <script src="assets/data/config.js"></script>
+  <script src="js/icons.js"></script>
+  <script src="js/whatsapp.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/services.js"></script>
+  <script src="js/portfolio.js"></script>
+  <script src="js/pricing.js"></script>
+  <script src="js/forms.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      if (document.getElementById("home-pricing")) window.Pricing.render("home-pricing");
+      if (document.getElementById("portfolio-home")) {
+        var host = document.getElementById("portfolio-home");
+        var list = window.SITE.portfolio.slice(0, 6);
+        host.innerHTML = list.map(function (item) {
+          var svc = window.SITE.services.find(function (s) { return s.id === item.service; });
+          var from = svc ? svc.theme.from : "#6366f1", to = svc ? svc.theme.to : "#ec4899", emoji = svc ? svc.emoji : "🖥️";
+          return '<article class="card portfolio-card reveal">' +
+            '<a class="portfolio-preview" href="#" onclick="return window.Portfolio.openDemo(\'' + item.id + '\')">' +
+              (item.image ? '<img src="' + item.image + '" alt="' + item.name + ' preview" loading="lazy">' :
+              '<div class="ph" style="background:linear-gradient(135deg,' + from + ',' + to + ')"><div class="ph-inner"><span class="ph-emoji">' + emoji + '</span><span class="ph-text">' + item.name + '</span></div></div>') +
+              '<div class="portfolio-overlay"><span class="btn btn-primary btn-sm">' + (window.icon ? window.icon("eye", 16) : "") + ' View Demo</span></div>' +
+            '</a>' +
+            '<div class="portfolio-body"><span class="chip">' + item.category + '</span><h3>' + item.name + '</h3><p>' + item.description + '</p></div>' +
+          '</article>';
+        }).join("");
+        window.appReveal && window.appReveal(host);
+      }
+    });
+  </script>
+</body>
+</html>

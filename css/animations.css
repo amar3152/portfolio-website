@@ -1,0 +1,94 @@
+/* =====================================================================
+   ANIMATIONS.CSS — Keyframes & decorative animation helpers
+   ===================================================================== */
+
+@keyframes blobFloat {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  33% { transform: translate(30px, -25px) scale(1.06); }
+  66% { transform: translate(-22px, 18px) scale(0.96); }
+}
+
+@keyframes floatY {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-14px); }
+}
+
+@keyframes waPulse {
+  0% { transform: scale(1); opacity: 0.8; }
+  100% { transform: scale(1.6); opacity: 0; }
+}
+
+@keyframes toastIn {
+  from { opacity: 0; transform: translateY(16px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes loaderPulse {
+  0%, 100% { transform: scale(1) rotate(-3deg); }
+  50% { transform: scale(1.12) rotate(3deg); }
+}
+
+@keyframes particleRise {
+  0% { transform: translateY(0) translateX(0); opacity: 0; }
+  12% { opacity: 0.9; }
+  100% { transform: translateY(-110vh) translateX(40px); opacity: 0; }
+}
+
+@keyframes spinSlow { to { transform: rotate(360deg); } }
+
+@keyframes bounceY {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+
+/* Animated particles in hero / CTA */
+.particles { position: absolute; inset: 0; overflow: hidden; pointer-events: none; }
+.particles i {
+  position: absolute; bottom: -20px; display: block; border-radius: 50%;
+  animation: particleRise linear infinite;
+}
+
+/* Hero text entrance (delivered via JS adding .in) */
+.hero-anim { opacity: 0; transform: translateY(24px); transition: opacity 0.8s var(--ease), transform 0.8s var(--ease); }
+.hero-anim.in { opacity: 1; transform: translateY(0); }
+
+/* Confetti-ish twinkle for celebration previews */
+.twinkle { position: absolute; width: 6px; height: 6px; border-radius: 50%; background: rgba(255,255,255,0.85); animation: twinkleAnim 2.4s ease-in-out infinite; }
+@keyframes twinkleAnim {
+  0%, 100% { opacity: 0.2; transform: scale(0.7); }
+  50% { opacity: 1; transform: scale(1.15); }
+}
+
+/* Marquee for tech strip */
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+.marquee { overflow: hidden; position: relative; }
+.marquee-track { display: flex; gap: 48px; width: max-content; animation: marquee 30s linear infinite; }
+.marquee:hover .marquee-track { animation-play-state: paused; }
+.marquee-item { display: flex; align-items: center; gap: 10px; font-family: var(--font-head); font-weight: 700; font-size: 1.05rem; color: var(--text-3); white-space: nowrap; }
+.marquee-item svg { width: 20px; height: 20px; color: var(--primary); }
+
+/* Pulsing live badge */
+@keyframes livePing {
+  0% { box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.5); }
+  100% { box-shadow: 0 0 0 10px rgba(16, 185, 129, 0); }
+}
+.live-dot { width: 9px; height: 9px; border-radius: 50%; background: var(--success); display: inline-block; animation: livePing 2s ease-out infinite; }
+
+/* Cursor glow (hero) */
+.cursor-glow {
+  position: absolute; width: 420px; height: 420px; border-radius: 50%;
+  background: radial-gradient(circle, rgba(99, 102, 241, 0.16), transparent 65%);
+  pointer-events: none; transform: translate(-50%, -50%); transition: opacity 0.3s;
+  opacity: 0; z-index: 0;
+}
+.hero:hover .cursor-glow { opacity: 1; }
+
+/* Flash highlight when landing on a service via URL anchor */
+@keyframes cardFlash {
+  0% { box-shadow: 0 0 0 4px var(--ring); }
+  100% { box-shadow: var(--shadow-sm); }
+}
+.card-flash { animation: cardFlash 1.6s var(--ease) 2; }

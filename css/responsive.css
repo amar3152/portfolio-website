@@ -1,0 +1,65 @@
+/* =====================================================================
+   RESPONSIVE.CSS — Breakpoints
+   ===================================================================== */
+
+@media (max-width: 1080px) {
+  .services-grid, .portfolio-grid, .feature-grid { grid-template-columns: repeat(2, 1fr); }
+  .other-grid { grid-template-columns: repeat(2, 1fr); }
+  .contact-grid { grid-template-columns: repeat(2, 1fr); }
+  .pricing-grid { gap: 18px; }
+  .cat-grid { grid-template-columns: repeat(3, 1fr); }
+  .trust-grid-3 { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 980px) {
+  .nav-links, .nav-actions .btn { display: none; }
+  .nav-toggle { display: grid; }
+  .hero-grid { grid-template-columns: 1fr; gap: 48px; }
+  .mock-wrap { max-width: 520px; margin-inline: auto; width: 100%; }
+  .trust-grid { grid-template-columns: repeat(2, 1fr); }
+  .stats-grid { grid-template-columns: repeat(2, 1fr); }
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+  .steps-grid { grid-template-columns: repeat(2, 1fr); }
+  .about-grid { grid-template-columns: 1fr; gap: 18px; }
+}
+
+@media (max-width: 720px) {
+  .container { width: min(100% - 36px, 1200px); }
+  .services-grid, .portfolio-grid, .feature-grid, .other-grid, .pricing-grid, .reviews-grid { grid-template-columns: 1fr; }
+  .form-grid { grid-template-columns: 1fr; }
+  .form-grid .full { grid-column: 1; }
+  .contact-grid { grid-template-columns: 1fr; }
+  .hero-stats { grid-template-columns: repeat(3, 1fr); gap: 10px; }
+  .hero-stat b { font-size: 1.15rem; }
+  .hero-stat span { font-size: 0.68rem; }
+  .float-card { display: none; }
+  .modal-hero, .modal-body { padding: 24px 22px; }
+  .modal-body .grid-2 { grid-template-columns: 1fr; }
+  .modal-body .service-feats { grid-template-columns: 1fr !important; }
+  .service-actions { grid-template-columns: 1fr; }
+  .footer-bottom { justify-content: center; text-align: center; }
+  .announce { font-size: 0.76rem; padding: 9px 40px; }
+  .svc-price-row { flex-wrap: wrap; }
+  .svc-price-row .pr { margin-left: auto; }
+  .step-card { padding: 20px; }
+  .cat-grid { grid-template-columns: repeat(2, 1fr); }
+  .trust-grid-3 { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 480px) {
+  .btn-row .btn { flex: 1 1 100%; }
+  .trust-grid { grid-template-columns: 1fr; }
+  .footer-grid { grid-template-columns: 1fr; gap: 32px; }
+  .portfolio-links { flex-direction: column; }
+  .steps-grid { grid-template-columns: 1fr; }
+  .hero-stat b { font-size: 1rem; }
+  .price-amount b { font-size: 2.2rem; }
+  .cat-grid { grid-template-columns: 1fr; }
+  .stats-grid { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 340px) {
+  .container { width: calc(100% - 28px); }
+  .hero .btn-row { flex-direction: column; align-items: stretch; }
+  .hero .btn-row .btn { width: 100%; }
+}
