@@ -15,8 +15,8 @@
      image path is set on the portfolio item in config.js */
   function placeholder(item) {
     var svc = svcFor(item.service);
-    var from = svc ? svc.theme.from : "#6366f1";
-    var to = svc ? svc.theme.to : "#ec4899";
+    var from = svc ? svc.theme.from : "#00AEEF";
+    var to = svc ? svc.theme.to : "#FF7A00";
     var emoji = svc ? svc.emoji : "🖥️";
     return '<div class="ph" style="background:linear-gradient(135deg,' + from + ',' + to + ')">' +
       '<div class="ph-inner"><span class="ph-emoji">' + emoji + '</span><span class="ph-text">' + item.name + '</span></div>' +

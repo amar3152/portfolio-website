@@ -48,9 +48,12 @@
     var svcSel = form.querySelector('[name="service"]');
     var pkgSel = form.querySelector('[name="package"]');
     if (svcSel) {
-      svcSel.innerHTML = ["Select service"].concat(S.services.map(function (s) { return s.name; }))
+      svcSel.innerHTML = ["Select service"]
+        .concat(S.services.map(function (s) { return s.name; }))
         .concat(S.otherServices.map(function (s) { return s.name; }))
-        .concat(["Custom / Other"]).map(function (o) { return '<option value="' + o + '">' + o + '</option>'; }).join("");
+        .concat(["Custom / Other"])
+        .filter(function (o, i, a) { return a.indexOf(o) === i; })
+        .map(function (o) { return '<option value="' + o + '">' + o + '</option>'; }).join("");
     }
     if (pkgSel) {
       pkgSel.innerHTML = ["Select package"].concat(S.pricingPlans.map(function (p) { return p.name; })).concat(["Custom / Not sure"]).map(function (o) { return '<option value="' + o + '">' + o + '</option>'; }).join("");
@@ -177,7 +180,7 @@
         { name: "message", required: true, min: 10 }
       ]);
       if (!res.ok) { window.appToast && window.appToast("Please fix the highlighted fields.", "error"); return; }
-      var lines = ["Hello Amar,"];
+      var lines = ["Hello AB Creative,"];
       lines.push("Name: " + res.data.name);
       if (res.data.email) lines.push("Email: " + res.data.email);
       if (res.data.phone) lines.push("Phone: " + res.data.phone);
@@ -209,7 +212,7 @@
       if (rating < 1) { window.appToast && window.appToast("Please select a star rating.", "error"); return; }
       if (!res.ok) { window.appToast && window.appToast("Please fix the highlighted fields.", "error"); return; }
 
-      var lines = ["Hello Amar, I would like to submit a review."];
+      var lines = ["Hello AB Creative, I would like to submit a review."];
       lines.push("Name: " + res.data.name);
       lines.push("Service: " + res.data["review-service"]);
       lines.push("Rating: " + rating + "/5");
@@ -223,7 +226,7 @@
         card.className = "card review-card";
         card.innerHTML = '<div class="review-stars">' + starsHtml(rating) + '</div>' +
           '<p>"' + res.data.text + '"</p>' +
-          '<div class="review-author"><div class="review-avatar" style="background:linear-gradient(135deg,#6366f1,#ec4899)">' + initials(res.data.name) + '</div>' +
+          '<div class="review-author"><div class="review-avatar" style="background:linear-gradient(135deg,#00AEEF,#FF7A00)">' + initials(res.data.name) + '</div>' +
           '<div><b>' + res.data.name + '</b><span>' + res.data["review-service"] + ' · ' + new Date().toLocaleDateString("en-IN", { day: "numeric", month: "short", year: "numeric" }) + '</span></div></div>';
         host.prepend(card);
         form.reset();

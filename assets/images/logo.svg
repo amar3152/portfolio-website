@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="badge" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#062244"/>
+      <stop offset="0.5" stop-color="#0A2E57"/>
+      <stop offset="1" stop-color="#0E3D6E"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#00AEEF"/>
+      <stop offset="0.55" stop-color="#FF7A00"/>
+      <stop offset="1" stop-color="#FFB000"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.45" stop-color="#dbeafe"/>
+      <stop offset="0.8" stop-color="#7dd3fc"/>
+      <stop offset="1" stop-color="#00AEEF"/>
+    </linearGradient>
+    <linearGradient id="gloss" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.45"/>
+      <stop offset="0.45" stop-color="#ffffff" stop-opacity="0.08"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="topglow" cx="0.5" cy="0.28" r="0.75">
+      <stop offset="0" stop-color="#7dd3fc" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#7dd3fc" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow" x="-40%" y="-40%" width="180%" height="220%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+    <filter id="softblur" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="8"/>
+    </filter>
+    <clipPath id="badgeClip">
+      <rect x="76" y="76" width="360" height="360" rx="92"/>
+    </clipPath>
+  </defs>
+
+  <!-- ground drop shadow -->
+  <ellipse cx="256" cy="452" rx="150" ry="18" fill="#000000" opacity="0.45" filter="url(#shadow)"/>
+
+  <!-- badge base -->
+  <rect x="76" y="76" width="360" height="360" rx="92" fill="url(#badge)" stroke="url(#ring)" stroke-width="6"/>
+
+  <!-- inner top light -->
+  <rect x="76" y="76" width="360" height="360" rx="92" fill="url(#topglow)"/>
+
+  <!-- glossy sheen (clipped to badge) -->
+  <g clip-path="url(#badgeClip)">
+    <rect x="-40" y="-40" width="640" height="280" fill="url(#gloss)" transform="rotate(-18 256 256)"/>
+  </g>
+
+  <!-- 3D extrusion of "AB" -->
+  <g fill="#061a33" opacity="0.22">
+    <text x="256" y="330" font-family="'Segoe UI', Arial, sans-serif" font-size="188" font-weight="800" text-anchor="middle">AB</text>
+    <text x="256" y="336" font-family="'Segoe UI', Arial, sans-serif" font-size="188" font-weight="800" text-anchor="middle">AB</text>
+    <text x="256" y="342" font-family="'Segoe UI', Arial, sans-serif" font-size="188" font-weight="800" text-anchor="middle">AB</text>
+    <text x="256" y="348" font-family="'Segoe UI', Arial, sans-serif" font-size="188" font-weight="800" text-anchor="middle">AB</text>
+    <text x="256" y="354" font-family="'Segoe UI', Arial, sans-serif" font-size="188" font-weight="800" text-anchor="middle">AB</text>
+    <text x="256" y="360" font-family="'Segoe UI', Arial, sans-serif" font-size="188" font-weight="800" text-anchor="middle">AB</text>
+    <text x="256" y="366" font-family="'Segoe UI', Arial, sans-serif" font-size="188" font-weight="800" text-anchor="middle">AB</text>
+    <text x="256" y="372" font-family="'Segoe UI', Arial, sans-serif" font-size="188" font-weight="800" text-anchor="middle">AB</text>
+    <text x="256" y="378" font-family="'Segoe UI', Arial, sans-serif" font-size="188" font-weight="800" text-anchor="middle">AB</text>
+  </g>
+
+  <!-- front face of "AB" -->
+  <text x="256" y="330" font-family="'Segoe UI', Arial, sans-serif" font-size="188" font-weight="800" text-anchor="middle" fill="url(#metal)" stroke="#ffffff" stroke-width="5" stroke-opacity="0.9">AB</text>
+
+  <!-- top light edge on letters -->
+  <text x="256" y="322" font-family="'Segoe UI', Arial, sans-serif" font-size="188" font-weight="800" text-anchor="middle" fill="#ffffff" opacity="0.35" filter="url(#softblur)">AB</text>
+
+  <!-- specular highlight -->
+  <ellipse cx="185" cy="150" rx="60" ry="26" fill="#ffffff" opacity="0.5" transform="rotate(-30 185 150)" filter="url(#softblur)"/>
+</svg>

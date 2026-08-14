@@ -1,5 +1,5 @@
 /* =====================================================================
-   SERVICES.JS — renders the 9 service products, category filters,
+   SERVICES.JS — renders the 11 service products, category filters,
    additional web services and the "View Demo" product modal.
    ===================================================================== */
 

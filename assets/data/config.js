@@ -1,4 +1,4 @@
-/* =====================================================================
+﻿/* =====================================================================
    CENTRAL SITE CONFIGURATION
    Edit everything from this one file — brand, contact, services,
    pricing, portfolio, FAQ, reviews, order process and more.
@@ -6,12 +6,12 @@
 
 window.SITE = {
   brand: {
-    name: "Amar Bhoite",
-    tagline: "Web Development & Digital Website Services",
+    name: "AB Creative",
+    tagline: "Digital Innovation Studio",
     location: "Maharashtra, India",
     announcement: "Custom Websites • Responsive Design • Personalized Experiences",
-    title: "Amar Bhoite | Web Development & Digital Website Services",
-    description: "Professional responsive websites for businesses, events, creators and personal brands. Explore custom website design, invitation websites, landing pages, e-commerce solutions and more.",
+    title: "AB Creative | Web Development & Digital Website Services",
+    description: "Professional responsive websites for businesses, events, creators and personal brands. Explore custom website design, invitation websites, landing pages, e-commerce and gym & fitness websites.",
     ogImage: "assets/images/og-image.png"
   },
 
@@ -20,7 +20,7 @@ window.SITE = {
     phone: "+918329690258",
     whatsapp: "918329690258",
     whatsappDisplay: "+91 8329690258",
-    email: "bhoiteamar3152000@gmail.com",
+    email: "abcreative3105@gmail.com",
     linkedin: "https://linkedin.com/in/amar-bhoite-93685822a",
     linkedinDisplay: "linkedin.com/in/amar-bhoite-93685822a",
     github: "https://github.com/Amar3152",
@@ -60,12 +60,14 @@ window.SITE = {
       { label: "Festival Website", url: "services.html#festival" },
       { label: "Price List Website", url: "services.html#price-list" },
       { label: "Review Website", url: "services.html#customer-review" },
-      { label: "Order Process Website", url: "services.html#order-process" }
+      { label: "Order Process Website", url: "services.html#order-process" },
+      { label: "Gym Website", url: "services.html#gym" },
+      { label: "E-commerce Website", url: "services.html#ecommerce" }
     ]
   },
 
   /* ---------------------------------------------------------------
-     MAIN SERVICES — 9 purchasable website products
+     MAIN SERVICES — 11 purchasable website products
      Set `price` to null to hide a price; the UI labels prices as
      "Starting From". `image` can be set to a real image path later.
      --------------------------------------------------------------- */
@@ -286,17 +288,68 @@ window.SITE = {
       delivery: "3–5 days",
       theme: { from: "#667eea", to: "#764ba2" },
       cta: "Create Order Process Website"
+    },
+    {
+      id: "gym",
+      name: "Gym Website",
+      category: "Fitness",
+      emoji: "🏋️",
+      tagline: "A powerful, motivating website for your gym or fitness studio.",
+      description: "A motivating fitness website with class schedules, trainer profiles, membership plans, photo galleries and WhatsApp booking — built to attract and convert new members.",
+      features: [
+        "Hero & branding section",
+        "Class schedule & timings",
+        "Trainer profiles",
+        "Membership plans & pricing",
+        "BMI / fitness tools",
+        "Facility photo gallery",
+        "Before / after gallery",
+        "Testimonials & reviews",
+        "Location & Google Map",
+        "WhatsApp & booking buttons",
+        "Mobile responsive design",
+        "Shareable URL"
+      ],
+      price: 6999,
+      delivery: "4–7 days",
+      theme: { from: "#ff512f", to: "#dd2476" },
+      cta: "Create Gym Website"
+    },
+    {
+      id: "ecommerce",
+      name: "E-commerce Website",
+      category: "E-commerce",
+      emoji: "🛒",
+      tagline: "An online store to showcase products and take orders with ease.",
+      description: "A modern online store with product catalog, categories, search, cart and WhatsApp-based checkout — perfect for selling online without complex platforms.",
+      features: [
+        "Product catalog",
+        "Categories & search",
+        "Product detail pages",
+        "Shopping cart",
+        "Order form",
+        "WhatsApp checkout",
+        "Offers & discounts",
+        "Product reviews",
+        "Gallery & images",
+        "Responsive design"
+      ],
+      price: 12999,
+      delivery: "7–12 days",
+      theme: { from: "#fc466b", to: "#3f5efb" },
+      cta: "Create E-commerce Website"
     }
   ],
 
   /* ---------------------------------------------------------------
-     ADDITIONAL WEB SERVICES — 17 items
+     ADDITIONAL WEB SERVICES — 18 items
      --------------------------------------------------------------- */
   otherServices: [
     { name: "Business Website", description: "A professional multi-section website that builds trust and turns visitors into customers.", features: ["Services", "About", "Gallery", "Contact & WhatsApp"] },
     { name: "Portfolio Website", description: "Showcase your work, projects and skills in a clean, modern online portfolio.", features: ["Project gallery", "Case studies", "Testimonials", "Contact CTA"] },
     { name: "Landing Page", description: "A high-converting single page focused on one goal — your campaign, product or offer.", features: ["Hero section", "Lead form", "CTA buttons", "Fast loading"] },
     { name: "E-commerce Website", description: "An online store with products, cart and checkout-ready structure.", features: ["Product catalog", "Cart", "Order forms", "WhatsApp checkout"] },
+    { name: "Gym Website", description: "A motivating fitness website with schedules, trainers, memberships and booking CTAs.", features: ["Class schedule", "Trainers", "Membership plans", "WhatsApp booking"] },
     { name: "Restaurant Website", description: "A mouth-watering website with menus, offers and table booking information.", features: ["Menu display", "Gallery", "Location & maps", "Order / reserve buttons"] },
     { name: "Salon Website", description: "A stylish website that helps salons showcase services and book appointments.", features: ["Service price list", "Stylists", "Booking CTA", "Gallery"] },
     { name: "Real Estate Website", description: "Present properties with beautiful listings and inquiry forms.", features: ["Property listings", "Image galleries", "Inquiry form", "WhatsApp contact"] },
@@ -375,7 +428,7 @@ window.SITE = {
     { title: "Review & Changes", detail: "You review a live preview and request changes until everything feels just right." },
     { title: "Final Approval", detail: "Once you love it, you give the final go-ahead for delivery." },
     { title: "Website Delivery", detail: "Your website goes live on your own domain or a shareable URL, fully working." },
-    { title: "Support", detail: "After launch I'm here for fixes, updates and any help you need." }
+    { title: "Support", detail: "After launch we're here for fixes, updates and any help you need." }
   ],
 
   /* ---------------------------------------------------------------
@@ -383,40 +436,36 @@ window.SITE = {
      Set `image` to a real image path to use it; leave empty for a
      themed placeholder preview generated automatically.
      --------------------------------------------------------------- */
-  portfolioCategories: ["All", "Birthday", "Proposal", "Wedding", "Baby Shower", "Anniversary", "Festival", "Business", "Landing Page", "E-commerce", "Other"],
+  portfolioCategories: ["All", "Birthday", "Proposal", "Wedding", "Baby Shower", "Anniversary", "Festival", "Business", "Fitness", "E-commerce", "Landing Page", "Other"],
 
   portfolio: [
-    { id: "demo-birthday-1", name: "Aarav's 7th Birthday", category: "Birthday", service: "birthday", description: "A colorful birthday website with countdown, balloons and a memory gallery.", image: "" },
-    { id: "demo-birthday-2", name: "Neha's Birthday Surprise", category: "Birthday", service: "birthday", description: "A surprise birthday site with music, cake animation and fireworks.", image: "" },
-    { id: "demo-proposal-1", name: "Will You Marry Me?", category: "Proposal", service: "proposal", description: "An interactive proposal experience with love story and Yes/No moment.", image: "" },
-    { id: "demo-proposal-2", name: "Our Love Story", category: "Proposal", service: "proposal", description: "A romantic journey with timeline, quotes and animated hearts.", image: "" },
-    { id: "demo-wedding-1", name: "Rohan & Sneha's Wedding", category: "Wedding", service: "wedding", description: "An elegant digital invitation with RSVP, map and event schedule.", image: "" },
-    { id: "demo-wedding-2", name: "Vikram & Aisha's Wedding", category: "Wedding", service: "wedding", description: "A floral-themed invitation with countdown and family section.", image: "" },
-    { id: "demo-babyshower-1", name: "Little Star Baby Shower", category: "Baby Shower", service: "baby-shower", description: "A pastel celebration website with balloons, clouds and registry.", image: "" },
-    { id: "demo-anniversary-1", name: "25 Years of Togetherness", category: "Anniversary", service: "anniversary", description: "A silver jubilee website with photo slideshow and fireworks.", image: "" },
-    { id: "demo-festival-1", name: "Happy Diwali Greetings", category: "Festival", service: "festival", description: "A glowing Diwali greeting with diyas, lanterns and music.", image: "" },
-    { id: "demo-festival-2", name: "Merry Christmas Wishes", category: "Festival", service: "festival", description: "A festive greeting with snowflakes, tree lights and sharing buttons.", image: "" },
-    { id: "demo-business-1", name: "Urban Bites Restaurant", category: "Business", service: "price-list", description: "A restaurant website with menu, offers and order buttons.", image: "" },
-    { id: "demo-business-2", name: "Glow & Co. Salon", category: "Business", service: "price-list", description: "A salon price list website with services, prices and booking CTA.", image: "" },
-    { id: "demo-landing-1", name: "FitPro Fitness Launch", category: "Landing Page", service: "price-list", description: "A high-converting landing page for a fitness program launch.", image: "" },
-    { id: "demo-ecommerce-1", name: "Saree Bazaar Store", category: "E-commerce", service: "customer-review", description: "An online storefront with product showcase and WhatsApp checkout.", image: "" },
-    { id: "demo-other-1", name: "Coach Amit Personal Site", category: "Other", service: "customer-review", description: "A personal brand website with skills, testimonials and contact.", image: "" }
+    { id: "demo-birthday-1", name: "Aarav's 7th Birthday", category: "Birthday", service: "birthday", description: "A colorful birthday website with countdown, balloons and a memory gallery.", image: "assets/images/01_Birthday_Website_1080x1350.png" },
+    { id: "demo-proposal-1", name: "Will You Marry Me?", category: "Proposal", service: "proposal", description: "An interactive proposal experience with love story and Yes/No moment.", image: "assets/images/02_Proposal_Website_1080x1350.png" },
+    { id: "demo-wedding-1", name: "Rohan & Sneha's Wedding", category: "Wedding", service: "wedding", description: "An elegant digital invitation with RSVP, map and event schedule.", image: "assets/images/03_Wedding_Invitation_1080x1350.png" },
+    { id: "demo-babyshower-1", name: "Little Star Baby Shower", category: "Baby Shower", service: "baby-shower", description: "A pastel celebration website with balloons, clouds and registry.", image: "assets/images/04_Baby_Shower_Website_1080x1350.png" },
+    { id: "demo-anniversary-1", name: "25 Years of Togetherness", category: "Anniversary", service: "anniversary", description: "A silver jubilee website with photo slideshow and fireworks.", image: "assets/images/05_Anniversary_Website_1080x1350.png" },
+    { id: "demo-festival-1", name: "Happy Diwali Greetings", category: "Festival", service: "festival", description: "A glowing Diwali greeting with diyas, lanterns and music.", image: "assets/images/06_Festival_Greeting_1080x1350.png" },
+    { id: "demo-business-1", name: "Urban Bites Restaurant", category: "Business", service: "price-list", description: "A restaurant website with menu, offers and order buttons.", image: "assets/images/07_Price_List_Website_1080x1350.png" },
+    { id: "demo-business-2", name: "Glow & Co. Salon", category: "Business", service: "price-list", description: "A salon price list website with services, prices and booking CTA.", image: "assets/images/08_Customer_Review_Website_1080x1350.png" },
+    { id: "demo-landing-1", name: "FitPro Fitness Launch", category: "Landing Page", service: "price-list", description: "A high-converting landing page for a fitness program launch.", image: "assets/images/09_Order_Process_Website_1080x1350.png" },
+    { id: "demo-gym-1", name: "IronCore Fitness Gym", category: "Fitness", service: "gym", description: "A motivating gym website with class schedules, trainers and membership plans.", image: "assets/images/Gym_Web_App_1080x1350.png" },
+    { id: "demo-ecommerce-1", name: "TrendyKart Online Store", category: "E-commerce", service: "ecommerce", description: "A modern online store with product catalog, cart and WhatsApp checkout.", image: "assets/images/Ecommerce_Web_App_1080x1350.png" }
   ],
 
   /* ---------------------------------------------------------------
      FAQ
      --------------------------------------------------------------- */
   faq: [
-    { q: "How long does a website take?", a: "Most websites are delivered within 2 to 7 days depending on the service and complexity. A custom website may take longer — I'll confirm the timeline before starting." },
+    { q: "How long does a website take?", a: "Most websites are delivered within 2 to 7 days depending on the service and complexity. A custom website may take longer — we'll confirm the timeline before starting." },
     { q: "Can I customize the design?", a: "Absolutely. Every website is built around your theme, colors, photos and ideas. You can request changes during the review phase until you're happy." },
-    { q: "Can I provide my own photos?", a: "Yes — your own photos make the website personal. Just share them over WhatsApp or email and I'll place them beautifully in the design." },
+    { q: "Can I provide my own photos?", a: "Yes — your own photos make the website personal. Just share them over WhatsApp or email and we'll place them beautifully in the design." },
     { q: "Can I add background music?", a: "Of course. Celebration websites (birthday, wedding, proposal and more) can include your chosen background music with an easy on/off button." },
     { q: "Can I connect my domain?", a: "Yes. If you already have a domain (like yourname.com) it can be connected to your website, or we can guide you on getting one." },
     { q: "Can you host the website?", a: "Yes, hosting can be arranged as an add-on. Your website will be live on a reliable, fast platform with a shareable URL." },
-    { q: "Can I request changes?", a: "Every package includes revision rounds. You can request changes and I'll make the adjustments before final delivery." },
+    { q: "Can I request changes?", a: "Every package includes revision rounds. You can request changes and we'll make the adjustments before final delivery." },
     { q: "Do you provide maintenance?", a: "Yes. A maintenance plan keeps your website updated, backed up and running smoothly after launch." },
     { q: "Can I share the website on WhatsApp?", a: "Yes — every website includes share buttons, so guests and friends can share it on WhatsApp, Facebook, Telegram or by copying the link." },
-    { q: "Can I order a custom website?", a: "Yes. If none of the ready-made services match your idea, use the custom quote form and I'll build a website tailored to you." },
+    { q: "Can I order a custom website?", a: "Yes. If none of the ready-made services match your idea, use the custom quote form and we'll build a website tailored to you." },
     { q: "Do you create e-commerce websites?", a: "Yes, e-commerce storefronts with product showcases, ordering and WhatsApp-based checkout are available." },
     { q: "How does the payment process work?", a: "We agree on the scope and price first. A part is paid to start the project and the balance after your approval and delivery." }
   ],
@@ -435,8 +484,8 @@ window.SITE = {
      STATS — only use numbers that are true / derived from this site
      --------------------------------------------------------------- */
   stats: [
-    { value: 9, suffix: "+", label: "Ready-Made Website Services" },
-    { value: 17, suffix: "+", label: "Additional Web Services" },
+    { value: 11, suffix: "+", label: "Ready-Made Website Services" },
+    { value: 18, suffix: "+", label: "Additional Web Services" },
     { value: 7, suffix: "-Step", label: "Simple Order Process" },
     { value: 100, suffix: "%", label: "Responsive & Mobile Ready" }
   ],
@@ -454,7 +503,7 @@ window.SITE = {
     { icon: "share", title: "Easy Sharing", text: "One-tap sharing on WhatsApp, Facebook, Telegram and more — built into your website." },
     { icon: "chat", title: "WhatsApp Integration", text: "Visitors can reach you directly through WhatsApp buttons and ordering." },
     { icon: "star", title: "Custom Features", text: "Countdowns, galleries, forms, music, maps — tailored features for your needs." },
-    { icon: "shield", title: "Post-launch Support", text: "I'm here after delivery for fixes, updates and guidance whenever you need help." }
+    { icon: "shield", title: "Post-launch Support", text: "We're here after delivery for fixes, updates and guidance whenever you need help." }
   ],
 
   /* ---------------------------------------------------------------
@@ -520,7 +569,7 @@ window.SITE = {
   websiteTypes: [
     "Birthday Website", "Proposal Website", "Wedding Invitation Website", "Baby Shower Website",
     "Anniversary Website", "Festival Greeting Website", "Price List Website", "Customer Review Website",
-    "Order Process Website", "Business Website", "Portfolio Website", "Landing Page", "E-commerce Website",
+    "Order Process Website", "Gym Website", "Business Website", "Portfolio Website", "Landing Page", "E-commerce Website",
     "Restaurant Website", "Salon Website", "Real Estate Website", "Educational Website", "Personal Website",
     "Custom Web Application", "Admin Dashboard", "Other / Custom Idea"
   ],

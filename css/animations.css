@@ -80,11 +80,25 @@
 /* Cursor glow (hero) */
 .cursor-glow {
   position: absolute; width: 420px; height: 420px; border-radius: 50%;
-  background: radial-gradient(circle, rgba(99, 102, 241, 0.16), transparent 65%);
+  background: radial-gradient(circle, rgba(0, 174, 239, 0.14), transparent 65%);
   pointer-events: none; transform: translate(-50%, -50%); transition: opacity 0.3s;
   opacity: 0; z-index: 0;
 }
 .hero:hover .cursor-glow { opacity: 1; }
+
+/* Slow animated gradient for the CTA banner */
+@keyframes gradPan {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Subtle glow pulse for brand marks and accents */
+@keyframes glowPulse {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(0, 174, 239, 0.35); }
+  50% { box-shadow: 0 0 22px 6px rgba(0, 174, 239, 0.12); }
+}
+.brand-mark { animation: glowPulse 5s ease-in-out infinite; }
 
 /* Flash highlight when landing on a service via URL anchor */
 @keyframes cardFlash {

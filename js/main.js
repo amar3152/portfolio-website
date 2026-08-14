@@ -77,6 +77,8 @@
     var btn = document.getElementById("theme-toggle");
     var saved = localStorage.getItem("ab-theme");
     if (saved === "dark") document.documentElement.setAttribute("data-theme", "dark");
+    else if (saved === "light") document.documentElement.removeAttribute("data-theme");
+    else document.documentElement.setAttribute("data-theme", "dark");
     if (!btn) return;
     function render() {
       var dark = document.documentElement.getAttribute("data-theme") === "dark";
@@ -118,7 +120,7 @@
   function initFab() {
     var fab = document.getElementById("fab-wa");
     if (!fab) return;
-    fab.href = window.WA.link("Hello Amar, I am interested in your website services. I would like to discuss my requirements.");
+    fab.href = window.WA.link("Hello AB Creative, I am interested in your website services. I would like to discuss my requirements.");
     fab.setAttribute("aria-label", "Chat on WhatsApp");
   }
 
@@ -228,7 +230,7 @@
       if (el.classList.contains("icon-btn")) el.innerHTML = window.icon("mail", 20);
     });
     document.querySelectorAll("[data-wa]").forEach(function (el) {
-      el.href = window.WA.link("Hello Amar, I am interested in your website services.");
+      el.href = window.WA.link("Hello AB Creative, I am interested in your website services.");
       if (el.classList.contains("icon-btn")) el.innerHTML = window.icon("whatsapp", 20);
       if (el.classList.contains("link-text")) el.textContent = S.contact.whatsappDisplay;
     });
@@ -256,7 +258,7 @@
       for (var i = 0; i < count; i++) {
         var dot = document.createElement("i");
         var size = 3 + Math.random() * 5;
-        var colors = ["#6366f1", "#8b5cf6", "#ec4899", "#38bdf8"];
+        var colors = ["#00AEEF", "#FF7A00", "#FFB000", "#ffffff"];
         dot.style.cssText = "width:" + size + "px;height:" + size + "px;left:" + Math.random() * 100 + "%;" +
           "background:" + colors[Math.floor(Math.random() * colors.length)] + ";" +
           "opacity:.55;animation-duration:" + (9 + Math.random() * 14) + "s;animation-delay:" + (-Math.random() * 14) + "s;";
@@ -408,7 +410,7 @@
   function renderReviews(containerId) {
     var host = document.getElementById(containerId);
     if (!host) return;
-    var colors = ["linear-gradient(135deg,#6366f1,#8b5cf6)", "linear-gradient(135deg,#ec4899,#f97316)", "linear-gradient(135deg,#10b981,#38bdf8)"];
+    var colors = ["linear-gradient(135deg,#00AEEF,#38bdf8)", "linear-gradient(135deg,#FF7A00,#FFB000)", "linear-gradient(135deg,#0f2a4a,#00AEEF)"];
     host.innerHTML = S.reviews.map(function (r, i) {
       var stars = "";
       for (var s = 0; s < 5; s++) stars += '<svg viewBox="0 0 24 24" fill="' + (s < r.rating ? "currentColor" : "none") + '" stroke="currentColor" stroke-width="1.6"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>';

@@ -10,12 +10,12 @@ window.WA = (function () {
   }
 
   function serviceMessage(serviceName) {
-    return "Hello Amar, I am interested in your " + serviceName + " website service. I would like to discuss my requirements.";
+    return "Hello AB Creative, I am interested in your " + serviceName + " website service. I would like to discuss my requirements.";
   }
 
   function orderMessage(form) {
     var parts = [];
-    parts.push("Hello Amar, I would like to place an order for a new website.");
+    parts.push("Hello AB Creative, I would like to place an order for a new website.");
     if (form.name) parts.push("Name: " + form.name);
     if (form.email) parts.push("Email: " + form.email);
     if (form.phone) parts.push("Phone: " + form.phone);
@@ -34,7 +34,7 @@ window.WA = (function () {
 
   function inquiryMessage(form) {
     var parts = [];
-    parts.push("Hello Amar, I would like a custom quote for a website.");
+    parts.push("Hello AB Creative, I would like a custom quote for a website.");
     if (form.name) parts.push("Name: " + form.name);
     if (form.email) parts.push("Email: " + form.email);
     if (form.phone) parts.push("Phone: " + form.phone);

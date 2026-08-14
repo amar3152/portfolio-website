@@ -1,11 +1,41 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
   <defs>
-    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#6366f1"/>
-      <stop offset="0.5" stop-color="#8b5cf6"/>
-      <stop offset="1" stop-color="#ec4899"/>
+    <linearGradient id="badge" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0A0F1E"/>
+      <stop offset="0.55" stop-color="#05070D"/>
+      <stop offset="1" stop-color="#101A2E"/>
     </linearGradient>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#00AEEF"/>
+      <stop offset="0.55" stop-color="#FF7A00"/>
+      <stop offset="1" stop-color="#FFB000"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.45" stop-color="#D8F4FF"/>
+      <stop offset="0.8" stop-color="#8FE0FF"/>
+      <stop offset="1" stop-color="#00AEEF"/>
+    </linearGradient>
+    <radialGradient id="topglow" cx="0.5" cy="0.25" r="0.8">
+      <stop offset="0" stop-color="#00AEEF" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#00AEEF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orangespot" cx="0.85" cy="0.95" r="0.7">
+      <stop offset="0" stop-color="#FF7A00" stop-opacity="0.4"/>
+      <stop offset="1" stop-color="#FF7A00" stop-opacity="0"/>
+    </radialGradient>
   </defs>
-  <rect width="64" height="64" rx="16" fill="url(#g)"/>
-  <text x="32" y="44" font-family="Arial, sans-serif" font-size="36" font-weight="800" fill="#fff" text-anchor="middle">A</text>
+
+  <rect x="76" y="76" width="360" height="360" rx="92" fill="url(#badge)" stroke="url(#ring)" stroke-width="8"/>
+  <rect x="76" y="76" width="360" height="360" rx="92" fill="url(#topglow)"/>
+  <rect x="76" y="76" width="360" height="360" rx="92" fill="url(#orangespot)"/>
+
+  <g fill="#05070D" opacity="0.35">
+    <text x="256" y="336" font-family="'Segoe UI', Arial, sans-serif" font-size="188" font-weight="800" text-anchor="middle">AB</text>
+    <text x="256" y="348" font-family="'Segoe UI', Arial, sans-serif" font-size="188" font-weight="800" text-anchor="middle">AB</text>
+    <text x="256" y="360" font-family="'Segoe UI', Arial, sans-serif" font-size="188" font-weight="800" text-anchor="middle">AB</text>
+    <text x="256" y="372" font-family="'Segoe UI', Arial, sans-serif" font-size="188" font-weight="800" text-anchor="middle">AB</text>
+  </g>
+
+  <text x="256" y="330" font-family="'Segoe UI', Arial, sans-serif" font-size="188" font-weight="800" text-anchor="middle" fill="url(#metal)" stroke="#ffffff" stroke-width="5" stroke-opacity="0.9">AB</text>
 </svg>
